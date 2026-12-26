@@ -22,13 +22,13 @@ nav-menu: true
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>
-		</dl>
-		<br />
-		<br />
-		<br />
-		<br />
-		<br />
-		<br />
+			<br />
+			<br />
+			<br />
+			<br />
+			<br />
+			<br />
+			</dl>
 
 		<span class="image left"><img src="{% link assets/images/3dprinting.jpg %}" alt="" /></span>
 		<dl> 

@@ -15,7 +15,7 @@ nav-menu: true
 		<header class="major">
 			<h2>Mechanics of Polymer Materials</h2>
 		</header>
-		<span class="image left"><img src="{% link assets/images/rubber.jpg %}" alt="" /></span>
+		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl> 
 			<dt>Multiscale Modelling with Machine Learning</dt>
 			<dd>
@@ -24,7 +24,7 @@ nav-menu: true
 
 			<br /> <!-- Add this line -->
 
-			<dt>Thermo-viscoelasticity, Dynamic Mechanical Analysis, Temperature Scanning Stress Relaxation </dt>
+			<dt>Thermo-viscoelasticity, Dynamic Mechanical Analysis, Stress Relaxation </dt>
 			<dd>
 				D. Huang, A Blume. Modeling and characterization of thermo-viscoelastic behavior of rubber compounds. Journal of Materials Research and Technology, 39(2025):8024-8034.
 				<ul class="actions">
@@ -39,9 +39,19 @@ nav-menu: true
 				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="button small">Learn more</a></li>
 				</ul>
 			</dd>
-
-
 		</dl>
+
+		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
+		<dl> 
+			<dt>3D Printing, Extrusion, Porosity  </dt>
+			<dd>
+				R. Rengers, A. Lagerweij, T. Bor, D. Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
+				<ul class="actions">
+				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="button small">Learn more</a></li>
+				</ul>
+			</dd>
+		</dl>
+		
 		<br />
 		<br />
 	</div>
@@ -71,7 +81,6 @@ nav-menu: true
 		</dd>
 	</dl>
 	<br />
-	<br />
 	</div>
 </section>
 
@@ -92,9 +101,6 @@ nav-menu: true
 			</ul>
 			</dd>
 		</dl>
-		<br />
-		<br />
-		<br />
 		<br />
 	</div>
 </section>

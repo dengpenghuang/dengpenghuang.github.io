@@ -10,18 +10,6 @@ img {
     max-width: 100%;
 }
 
-.research-topic-layout {
-	display: grid;
-	grid-template-columns: minmax(120px, 30%) minmax(0, 1fr);
-	align-items: flex-start;
-	gap: 1.5em;
-
-	.research-topic-content {
-		min-width: 0;
-		margin: 0;
-	}
-}
-
 .image {
 		border: 0;
 		display: inline-block;
@@ -32,8 +20,8 @@ img {
 		}
 
 	&.research-topic-image {
-		width: 100%;
-		max-width: none;
+		flex: 0 0 30%;
+		max-width: 30%;
 
 		img {
 			width: 100%;

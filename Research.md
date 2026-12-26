@@ -15,9 +15,8 @@ nav-menu: true
 		<header class="major">
 			<h2>Mechanics of Polymer Materials</h2>
 		</header>
-		<div class="research-topic-layout">
-		<span class="image research-topic-image"><img src="{% link assets/images/rubber.jpg %}" alt="Rubber materials research" /></span>
-		<dl class="research-topic-content">
+		<span class="image left"><img src="{% link assets/images/rubber.jpg %}" alt="" /></span>
+		<dl> 
 			<dt>Multiscale Modelling with Machine Learning</dt>
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
@@ -41,8 +40,8 @@ nav-menu: true
 				</ul>
 			</dd>
 
+
 		</dl>
-		</div>
 		<br />
 		<br />
 	</div>

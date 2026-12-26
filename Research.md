@@ -21,27 +21,9 @@ nav-menu: true
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>
-
-			<br /> <!-- Add this line -->
-
-			<dt>Thermo-viscoelasticity, Dynamic Mechanical Analysis, Stress Relaxation </dt>
-			<dd>
-				D. Huang, A Blume. Modeling and characterization of thermo-viscoelastic behavior of rubber compounds. Journal of Materials Research and Technology, 39(2025):8024-8034.
-				<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="button small">Learn more</a></li>
-				</ul>
-			</dd>
-
-			<dt>3D Printing, Extrusion, Porosity  </dt>
-			<dd>
-				R. Rengers, A. Lagerweij, T. Bor, D. Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
-				<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="button small">Learn more</a></li>
-				</ul>
-			</dd>
 		</dl>
 
-		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
+		<span class="image left"><img src="{% link assets/images/3dprinting.jpg %}" alt="" /></span>
 		<dl> 
 			<dt>3D Printing, Extrusion, Porosity  </dt>
 			<dd>
@@ -51,7 +33,17 @@ nav-menu: true
 				</ul>
 			</dd>
 		</dl>
-		
+
+		<span class="image left"><img src="{% link assets/images/viscoelastic.jpg %}" alt="" /></span>
+		<dl>
+			<dt>Thermo-viscoelasticity, Dynamic Mechanical Analysis, Stress Relaxation </dt>
+			<dd>
+				D. Huang, A Blume. Modeling and characterization of thermo-viscoelastic behavior of rubber compounds. Journal of Materials Research and Technology, 39(2025):8024-8034.
+				<ul class="actions">
+				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="button small">Learn more</a></li>
+				</ul>
+			</dd>
+		</dl>
 		<br />
 		<br />
 	</div>

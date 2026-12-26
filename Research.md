@@ -28,6 +28,13 @@ nav-menu: true
 				<ul class="actions">
 				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="button small">Learn more</a></li>
 				</ul>
+
+				Rens Rengers, Almer Lagerweij, Ton Bor, Dengpeng Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
+				<ul class="actions">
+				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="button small">Learn more</a></li>
+				</ul>
+
+
 			</dd>
 		</dl>
 		<br />

@@ -10,6 +10,18 @@ img {
     max-width: 100%;
 }
 
+.research-topic-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 1.5em;
+
+	.research-topic-content {
+		flex: 1 1 auto;
+		min-width: 0;
+		margin: 0;
+	}
+}
+
 .image {
 		border: 0;
 		display: inline-block;
@@ -18,6 +30,17 @@ img {
 		img {
 			display: block;
 		}
+
+	&.research-topic-image {
+		flex: 0 0 30%;
+		max-width: 30%;
+
+		img {
+			width: 100%;
+			height: 350px;
+			object-fit: contain;
+		}
+	}
 
 		&.left,
 		&.right {

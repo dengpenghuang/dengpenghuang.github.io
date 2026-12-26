@@ -15,6 +15,7 @@ nav-menu: true
 		<header class="major">
 			<h2>Mechanics of Polymer Materials</h2>
 		</header>
+
 		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl> 
 			<dt>Multiscale Modelling with Machine Learning</dt>
@@ -22,6 +23,8 @@ nav-menu: true
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>
 		</dl>
+		<br />
+		<br />
 		<br />
 
 		<span class="image left"><img src="{% link assets/images/3dprinting.jpg %}" alt="" /></span>

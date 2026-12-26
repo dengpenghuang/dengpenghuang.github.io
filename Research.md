@@ -1,7 +1,7 @@
 ---
 title: Research
 layout: landing
-description: 'Modelling and Simulation of Elastomers | Soft Robotics | Metal Cutting'
+description: 'Material Modelling and Simulation'
 image: assets/images/peak.jpg
 nav-menu: true
 ---
@@ -13,7 +13,7 @@ nav-menu: true
 <section id="one">
 	<div class="inner">
 		<header class="major">
-			<h2>Mechanics of Elastomers</h2>
+			<h2>Mechanics of Polymer Materials</h2>
 		</header>
 		<span class="image left"><img src="{% link assets/images/rubber.jpg %}" alt="" /></span>
 		<dl> 
@@ -29,12 +29,10 @@ nav-menu: true
 				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="button small">Learn more</a></li>
 				</ul>
 
-				Rens Rengers, Almer Lagerweij, Ton Bor, Dengpeng Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
+				R. Rengers, A. Lagerweij, T. Bor, D. Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
 				<ul class="actions">
 				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="button small">Learn more</a></li>
 				</ul>
-
-
 			</dd>
 		</dl>
 		<br />

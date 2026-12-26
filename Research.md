@@ -17,7 +17,7 @@ nav-menu: true
 		</header>
 
 		<div class="research-topic">
-		<span class="image"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
+		<span class="research-topic-image"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl>
 			<dt>Multiscale Modelling with Machine Learning</dt>
 			<dd>

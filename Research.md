@@ -24,6 +24,11 @@ nav-menu: true
 			</dd>
 		</dl>
 		<br />
+		<br />
+		<br />
+		<br />
+		<br />
+		<br />
 
 		<span class="image left"><img src="{% link assets/images/3dprinting.jpg %}" alt="" /></span>
 		<dl> 

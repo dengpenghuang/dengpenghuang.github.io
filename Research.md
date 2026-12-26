@@ -16,19 +16,22 @@ nav-menu: true
 			<h2>Mechanics of Polymer Materials</h2>
 		</header>
 
-		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
-		<dl> 
+		<div class="research-topic">
+		<span class="image"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
+		<dl>
 			<dt>Multiscale Modelling with Machine Learning</dt>
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>
 		</dl>
+		</div>
 		<br />
 		<br />
 		<br />
 
-		<span class="image left"><img src="{% link assets/images/3dprinting.jpg %}" alt="" /></span>
-		<dl> 
+		<div class="research-topic">
+		<span class="image"><img src="{% link assets/images/3dprinting.jpg %}" alt="" /></span>
+		<dl>
 			<dt>3D Printing, Extrusion, Porosity  </dt>
 			<dd>
 				R. Rengers, A. Lagerweij, T. Bor, D. Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
@@ -37,9 +40,11 @@ nav-menu: true
 				</ul>
 			</dd>
 		</dl>
+		</div>
 		<br />
 
-		<span class="image left"><img src="{% link assets/images/viscoelastic.jpg %}" alt="" /></span>
+		<div class="research-topic">
+		<span class="image"><img src="{% link assets/images/viscoelastic.jpg %}" alt="" /></span>
 		<dl>
 			<dt>Thermo-viscoelasticity, Dynamic Mechanical Analysis, Stress Relaxation </dt>
 			<dd>
@@ -49,6 +54,7 @@ nav-menu: true
 				</ul>
 			</dd>
 		</dl>
+		</div>
 		<br />
 		<br />
 	</div>
@@ -62,8 +68,9 @@ nav-menu: true
 		<header class="major">
 			<h2>Dielectric Elastomers for Soft Robotic Dynamics</h2>
 		</header>
-		<span class="image left"><img src="{% link assets/images/dea.jpg %}" alt="" /></span> 
-	<dl> 
+		<div class="research-topic">
+		<span class="image"><img src="{% link assets/images/dea.jpg %}" alt="" /></span>
+	<dl>
 		<dt>Electromechanics, Geometrically Exact Beam, Multibody System Dynamics, Optimal Control</dt>
 		<dd>
 			D. Huang, S. Leyendecker. Optimal control of dielectric elastomer actuated multibody dynamical systems. Soft Robotics, 10(2023)(5):897-911.
@@ -77,6 +84,7 @@ nav-menu: true
 			</ul>
 		</dd>
 	</dl>
+		</div>
 	<br />
 	<br />
 	<br />
@@ -89,8 +97,9 @@ nav-menu: true
 	<header class="major">
 		<h2>Modeling Plasticity with Machine Learning</h2>
 	</header>
-		<span class="image left"><img src="{% link assets/images/ml_plasticity.png %}" alt="" /></span> 
-		<dl> 
+		<div class="research-topic">
+		<span class="image"><img src="{% link assets/images/ml_plasticity.png %}" alt="" /></span>
+		<dl>
 			<dt>Hyperelasticity, Finite Plasticity, Machine Learning</dt>
 			<dd>
 			D. Huang, J. N. Fuhg, C. Weißenfels, P. Wriggers. A machine learning based plasticity model using proper orthogonal decomposition. Computer Methods in Applied Mechanics and Engineering, 365 (2020), 113008.
@@ -100,6 +109,7 @@ nav-menu: true
 			</ul>
 			</dd>
 		</dl>
+		</div>
 		<br />
 		<br />
 		<br />
@@ -112,8 +122,9 @@ nav-menu: true
 	<header class="major">
 			<h2>Simulation of Metal Cutting Processes</h2>
 		</header>
-	<span class="image left"><img src="{% link assets/images/cut170.jpg %}" alt="" /></span> 
-	<dl> 
+	<div class="research-topic">
+	<span class="image"><img src="{% link assets/images/cut170.jpg %}" alt="" /></span>
+	<dl>
 		<dt>Meshfree Method, Ductile Fracture, Finite Plasticity, High Performance Computing</dt>
 		<dd>
 			S. Kumar, P. Gosselet, D. Huang, C. Weißenfels, P. Wriggers. Parallel multiphysics simulation for the stabilized Optimal Transportation Meshfree (OTM) method. Journal of Computational Science, 62(2022):101739.
@@ -127,5 +138,6 @@ nav-menu: true
 			</ul>
 		</dd>
 	</dl>
+	</div>
 	</div>
 </section>

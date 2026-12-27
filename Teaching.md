@@ -18,30 +18,47 @@ nav-menu: true
 			<table>
 				<thead>
 					<tr>
-						<th>Time</th>
+						<th>Year</th>
+						<th>Month</th>
 						<th>Course</th>
 						<th>Programme</th>
 					</tr>
 				</thead>
 				<tbody>
 					<tr>
-						<td>Q2/2023/24/25</td>
-						<td>Simulation of Injection Molding</td>
+						<td>2027</td>
+						<td>02-03</td>
+						<td>Modelling and Programming 3</td>
 						<td>BSc-ME</td>
 					</tr>
 					<tr>
-						<td>05/2023/24/25</td>
-						<td>Elastomer Science and Engineering</td>
+						<td>2027</td>
+						<td>05</td>
+						<td>Machine Learning for Engineering</td>
+						<td>MSc-BE/RoBo/ME</td>
+					</tr>
+					<tr>
+						<td>2023/24/25/26/27</td>
+						<td>11-12</td>
+						<td>Simulation of Injection Moulding</td>
+						<td>BSc-ME</td>
+					</tr>
+					<tr>
+						<td>2023/24/25/26/27</td>
+						<td>05</td>
+						<td>Elastomer Science and Engineering (1 lecture)</td>
 						<td>MSc-ME</td>
 					</tr>
 					<tr>
-						<td>07/2024/25</td>
-						<td>Matching Day ME - Statics</td>
+						<td>2024,2025</td>
+						<td>07</td>
+						<td>Matching Day ME - Statics (1 lecture)</td>
 						<td>BSc-ME</td>
 					</tr>
 					<tr>
-						<td>11/2020, 10/2021</td>
-						<td>Matlab Programming for Dynamics</td>
+						<td>2020,2021</td>
+						<td>10</td>
+						<td>Matlab Programming for Dynamics (1 lecture)</td>
 						<td>MSc-ME</td>
 					</tr>
 				</tbody>
@@ -54,19 +71,34 @@ nav-menu: true
 			<table>
 				<thead>
 					<tr>
-						<th>Time</th>
+						<th>Year</th>
+						<th>Month</th>
 						<th>Project</th>
 						<th>Programme</th>
 					</tr>
 				</thead>
 				<tbody>
 					<tr>
-						<td>04/2024 - 07/2024</td>
+						<td>2026</td>
+						<td>04-07</td>
+						<td> Design and Analysis of a Motorized off-road Camera Dolly</td>
+						<td>BSc-ME</td>
+					</tr>
+					<tr>
+						<td>2025</td>
+						<td>04-07</td>
+						<td> Design of a Patient Lift</td>
+						<td>BSc-ME</td>
+					</tr>
+					<tr>
+						<td>2024</td>
+						<td>04-07</td>
 						<td> Design of a Water Tower Support Structure</td>
 						<td>BSc-ME</td>
 					</tr>
 					<tr>
-						<td>04/2023 - 07/2023</td>
+						<td>2023</td>
+						<td>04-07</td>
 						<td>Design of a Portable Maintenance Crane for Floating Wind Turbines</td>
 						<td>BSc-ME</td>
 					</tr>
@@ -75,7 +107,7 @@ nav-menu: true
 		</div>
 
 		<!-- Tutoring -->
-		<h3 id="elements">University Teaching Qualification</h3>
+		<h3 id="elements">University Teaching Qualification (UTQ)</h3>
 		<div class="table-wrapper">
 			<table>
 				<thead>
@@ -109,6 +141,10 @@ nav-menu: true
 						<td> C5 - Professionalization</td>
 						<td>10/2024</td>
 					</tr>
+					<tr>
+						<td> Certificate and Ceremony</td>
+						<td>03/2025</td>
+					</tr>
 				</tbody>
 			</table>
 		</div>
@@ -131,16 +167,16 @@ nav-menu: true
 			<table>
 				<tbody>
 					<tr>
-						<td>Finite Element Method (Linear and Nonlinear)</td>
+						<td>Finite Element Method</td>
 					</tr>
 					<tr>
-						<td>Continuum Mechanics (or Mechanics of Materials)</td>
+						<td>Continuum Mechanics</td>
 					</tr>
 					<tr>
 						<td>Statics</td>
 					</tr>
 					<tr>
-						<td>Dynamics (including Multibody System Dynamics)</td>
+						<td>Dynamics (Multibody System Dynamics)</td>
 					</tr>
 					<tr>
 						<td>Beams and Shells</td>

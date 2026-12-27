@@ -30,7 +30,7 @@ github_username:  dengpenghuang
 
 # homepage tiles
 tiles-source: pages # accepts "posts" or "pages"
-tiles-count: 3
+tiles-count: 4
 
 # Build settings
 theme: minima

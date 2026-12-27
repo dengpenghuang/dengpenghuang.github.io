@@ -15,15 +15,13 @@ nav-menu: true
 		<header class="major">
 			<h2>Mechanics of Polymer Materials</h2>
 		</header>
-		
+
 		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl> 
-			<dt>Multiscale Modelling with Machine Learning</dt>
+			<dt>Multiscale Constitutive Modelling with Machine Learning</dt>
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>
-			<br />
-			<br />
 			<br />
 			<br />
 			<br />
@@ -42,10 +40,14 @@ nav-menu: true
 			<dd>
 				R. Rengers, A. Lagerweij, T. Bor, D. Huang. Influence of twin-screw extrusion parameters on porosity in 3D-printed elastomer compounds. Materials & Design, 272(2026):117764.
 				<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1016/j.matdes.2026.117764" class="small button next scrolly">Learn More </a></li>
 				</ul>
 			</dd>
 		</dl>
+		<br />
+		<br />
+		<br />
+		<br />
 		<br />
 
 		<span class="image left"><img src="{% link assets/images/viscoelastic.jpg %}" alt="" /></span>
@@ -54,7 +56,7 @@ nav-menu: true
 			<dd>
 				D. Huang, A Blume. Modeling and characterization of thermo-viscoelastic behavior of rubber compounds. Journal of Materials Research and Technology, 39(2025):8024-8034.
 				<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="small button next scrolly">Learn more</a></li>
 				</ul>
 			</dd>
 		</dl>
@@ -77,12 +79,12 @@ nav-menu: true
 		<dd>
 			D. Huang, S. Leyendecker. Optimal control of dielectric elastomer actuated multibody dynamical systems. Soft Robotics, 10(2023)(5):897-911.
 			<ul class="actions">
-				<li><a href="https://doi.org/10.1089/soro.2022.0162" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1089/soro.2022.0162" class="small button next scrolly">Learn more</a></li>
 			</ul>
 
 			D. Huang, S. Leyendecker. An electromechanically coupled beam model for dielectric elastomer actuators. Computational Mechanics, 69(2022)(3):805-824.
 			<ul class="actions">
-				<li><a href="https://doi.org/10.1007/s00466-021-02115-0" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1007/s00466-021-02115-0" class="small button next scrolly">Learn more</a></li>
 			</ul>
 		</dd>
 	</dl>
@@ -105,7 +107,7 @@ nav-menu: true
 			D. Huang, J. N. Fuhg, C. Weißenfels, P. Wriggers. A machine learning based plasticity model using proper orthogonal decomposition. Computer Methods in Applied Mechanics and Engineering, 365 (2020), 113008.
 
 			<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.cma.2020.113008" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1016/j.cma.2020.113008" class="small button next scrolly">Learn more</a></li>
 			</ul>
 			</dd>
 		</dl>
@@ -127,12 +129,11 @@ nav-menu: true
 		<dd>
 			S. Kumar, P. Gosselet, D. Huang, C. Weißenfels, P. Wriggers. Parallel multiphysics simulation for the stabilized Optimal Transportation Meshfree (OTM) method. Journal of Computational Science, 62(2022):101739.
 			<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.jocs.2022.101739" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1016/j.jocs.2022.101739" class="small button next scrolly">Learn more</a></li>
 			</ul>
-
 			D. Huang, C. Weißenfels, P. Wriggers. Modelling of serrated chip formation processes using the stabilized optimal transportation meshfree method. International Journal of Mechanical Sciences, 155(2019):323-333.
 			<ul class="actions">
-				<li><a href="https://doi.org/10.1016/j.ijmecsci.2019.03.005" class="button small">Learn more</a></li>
+				<li><a href="https://doi.org/10.1016/j.ijmecsci.2019.03.005" class="small button next scrolly">Learn more</a></li>
 			</ul>
 		</dd>
 	</dl>

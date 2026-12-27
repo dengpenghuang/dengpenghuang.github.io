@@ -49,7 +49,7 @@ nav-menu: true
 				<tbody>
 					<tr>
 						<td>09/2015 - 11/2019</td>
-						<td>PhD (2020)</td> 
+						<td>PhD (12/2020)</td> 
 						<td>Computational Mechanics</td> 
 						<td>Leibniz University of Hannover, Germany</td>
 					</tr>

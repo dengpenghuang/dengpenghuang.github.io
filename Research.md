@@ -18,7 +18,7 @@ nav-menu: true
 
 		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl> 
-			<dt>Multiscale Constitutive Modelling with Machine Learning</dt>
+			<dt>Multiscale Modelling, Machine Learning</dt>
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>
@@ -54,7 +54,7 @@ nav-menu: true
 		<dl>
 			<dt>Thermo-viscoelasticity, Dynamic Mechanical Analysis, Stress Relaxation </dt>
 			<dd>
-				D. Huang, A Blume. Modeling and characterization of thermo-viscoelastic behavior of rubber compounds. Journal of Materials Research and Technology, 39(2025):8024-8034.
+				D. Huang, A. Blume. Modeling and characterization of thermo-viscoelastic behavior of rubber compounds. Journal of Materials Research and Technology, 39(2025):8024-8034.
 				<ul class="actions">
 				<li><a href="https://doi.org/10.1016/j.jmrt.2025.11.129" class="small button next scrolly">Learn more</a></li>
 				</ul>

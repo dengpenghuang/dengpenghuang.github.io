@@ -1,7 +1,7 @@
 ---
 title: Research
 layout: landing
-description: 'Material Modelling and Simulation'
+description: 'Modelling and Simulation of Polymer Materials'
 image: assets/images/peak.jpg
 nav-menu: true
 ---

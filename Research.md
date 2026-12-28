@@ -18,7 +18,7 @@ nav-menu: true
 
 		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl> 
-			<dt>Multiscale Modelling, Machine Learning</dt>
+			<dt>`Multiscale Modelling`, Machine Learning</dt>
 			<dd>
 				Filler Dispersion Analysis, Filler Modelling, Homogenization
 			</dd>

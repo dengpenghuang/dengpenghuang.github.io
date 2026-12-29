@@ -18,18 +18,17 @@ nav-menu: true
 
 		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
 		<dl> 
-			<dt>`Multiscale Modelling`, Machine Learning</dt>
+			<dt>Multiscale Modelling, Machine Learning</dt>
 			<dd>
-				Filler Dispersion Analysis, Filler Modelling, Homogenization
+				M.Tankink, V.M. Nguyen-Thanh, Dengpeng Huang, Multiscale Modelling of Elastomers Using a Preconditioned Mixed FFT-based Homogenization
 			</dd>
-			<br />
-			<br />
-			<br />
-			<br />
-			<br />
-			<br />
-			<br />
-			<br />
+				<br/>
+			<dd>
+				E. Karaseva, I.M. Gitman, A. Blume. T.C. Bor, D. Huang. Modelling the 3D geometrical structure of carbon black aggregates as filler in rubber compounds. Carbon Trends, 24(2026):100680.
+				<ul class="actions">
+				<li><a href="https://doi.org/10.1016/j.cartre.2026.100680" class="small button next scrolly">Learn More </a></li>
+				</ul>
+			</dd>
 			<br />
 			<br />
 			</dl>
@@ -46,9 +45,6 @@ nav-menu: true
 		</dl>
 		<br />
 		<br />
-		<br />
-		<br />
-		<br />
 
 		<span class="image left"><img src="{% link assets/images/viscoelastic.jpg %}" alt="" /></span>
 		<dl>
@@ -60,8 +56,6 @@ nav-menu: true
 				</ul>
 			</dd>
 		</dl>
-		<br />
-		<br />
 	</div>
 </section>
 
@@ -88,9 +82,6 @@ nav-menu: true
 			</ul>
 		</dd>
 	</dl>
-	<br />
-	<br />
-	<br />
 	</div>
 </section>
 
@@ -111,7 +102,6 @@ nav-menu: true
 			</ul>
 			</dd>
 		</dl>
-		<br />
 		<br />
 		<br />
 	</div>

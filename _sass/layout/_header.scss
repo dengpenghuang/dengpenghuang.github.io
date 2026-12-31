@@ -41,7 +41,7 @@
 					'background-color #{_duration(transition)} ease-in-out',
 					'color #{_duration(transition)} ease-in-out'
 				));
-				background-color: _palette(bg2);
+				background-color: transparent
 				color: _palette(fg);
 				display: inline-block;
 				line-height: 1.65em;
@@ -51,13 +51,13 @@
 
 			&:hover {
 				strong {
-					background-color: _palette();
+					background-color: _palette(highlight);
 				}
 			}
 
 			&:active {
 				strong {
-					background-color: desaturate(darken(_palette(), 15), 5);
+					background-color: desaturate(darken(_palette(highlight), 15), 5);
 				}
 			}
 		}

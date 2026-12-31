@@ -51,13 +51,13 @@
 
 			&:hover {
 				strong {
-					background-color: _palette(highlight);
+					background-color: _palette();
 				}
 			}
 
 			&:active {
 				strong {
-					background-color: desaturate(darken(_palette(highlight), 15), 5);
+					background-color: desaturate(darken(_palette(), 15), 5);
 				}
 			}
 		}

@@ -41,7 +41,8 @@
 					'background-color #{_duration(transition)} ease-in-out',
 					'color #{_duration(transition)} ease-in-out'
 				));
-				background-color: transparent
+				background-color: transparent;
+				// background-color: _palette(bg2);
 				color: _palette(fg);
 				display: inline-block;
 				line-height: 1.65em;
@@ -138,7 +139,7 @@
 			position: absolute;
 
 			&.style1 { .logo { strong { color: _palette(bg2); } } }
-			&.style2 { .logo { strong { color: _palette(bg2); } } }
+			&.style2 { .logo { strong { color: _palette(fg); } } }
 			&.style3 { .logo { strong { color: _palette(bg2); } } }
 			&.style4 { .logo { strong { color: _palette(bg2); } } }
 			&.style5 { .logo { strong { color: _palette(bg2); } } }

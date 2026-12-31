@@ -20,7 +20,7 @@ nav-menu: true
 		<dl> 
 			<dt>Multiscale Modelling, Machine Learning</dt>
 			<dd>
-				M.Tankink, V.M. Nguyen-Thanh, Dengpeng Huang, Multiscale Modelling of Elastomers Using a Preconditioned Mixed FFT-based Homogenization
+				Multiscale Modelling of Elastomers Using a Preconditioned Mixed FFT-based Homogenization Approach
 			</dd>
 				<br/>
 			<dd>

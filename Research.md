@@ -13,7 +13,7 @@ nav-menu: true
 <section id="one">
 	<div class="inner">
 		<header class="major">
-			<h2>Mechanics of Polymer Materials</h2>
+			<h2>Mechanics of Elastomers</h2>
 		</header>
 
 		<span class="image left"><img src="{% link assets/images/rve.jpg %}" alt="" /></span>
